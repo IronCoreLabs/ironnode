@@ -2,10 +2,10 @@
 # yarn lockfile v1
 
 
-"@ironcorelabs/ironnode@^1.1.2-pre":
-  version "1.2.0"
-  resolved "https://registry.yarnpkg.com/@ironcorelabs/ironnode/-/ironnode-1.2.0.tgz#a870b50d8e36f22fd8d260ec71f43ff26e58fd74"
-  integrity sha512-w/oPghtGlf+1DFdcPv2d0BXPE4ZZI3VruGDkQfZzGS59knHB2L3vtLDFpNxh0B4CdPeCdz/Co0vky7zqYnhmuA==
+"@ironcorelabs/ironnode@^1.3.0":
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/@ironcorelabs/ironnode/-/ironnode-1.3.0.tgz#2955d634e0d1a41d491d2050895774bfdd655295"
+  integrity sha512-KP2ytIMmDRdOy7SPnKR2DRD4lvHh6II+pRVUpJnt9fdqi1V43EihfYsqbQquw6RLgAjlW/hkU4kGmyGjuzHdqA==
   dependencies:
     "@ironcorelabs/recrypt-node-binding" "^0.11.0"
     futurejs "2.2.1"
@@ -126,9 +126,9 @@ semver@^7.5.3:
   integrity sha512-rUCObTnP32Q08R2uuIrt7r9PlEonuTmtuXYcW6s5kjdlj3xbnwe+21yXptAUYcMAABLkYYTtnmzb3w3EDZfueA==
 
 tar@^7.4.0:
-  version "7.5.22"
-  resolved "https://registry.yarnpkg.com/tar/-/tar-7.5.22.tgz#a696f998136e71487dc3f869a85bba2c67971ba9"
-  integrity sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==
+  version "7.5.24"
+  resolved "https://registry.yarnpkg.com/tar/-/tar-7.5.24.tgz#fc6e4eba45b5ac893f63457f090484df3639b8dc"
+  integrity sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==
   dependencies:
     "@isaacs/fs-minipass" "^4.0.0"
     chownr "^3.0.0"
